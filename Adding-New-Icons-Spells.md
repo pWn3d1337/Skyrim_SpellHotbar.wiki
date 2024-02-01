@@ -1,4 +1,4 @@
-# Adding support to other Mods
+# Spell config Formats
 Spellhotbar reads a lot of configuration (spell config & icons) from csv files
 
 ### Format
