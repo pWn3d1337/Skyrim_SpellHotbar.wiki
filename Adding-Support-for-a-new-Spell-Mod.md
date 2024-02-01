@@ -1,0 +1,2 @@
+# Use Python script
+[stitch_icon_atlas.py](https://github.com/pWn3d1337/Skyrim_SpellHotbar/blob/master/python_scripts/stitch_icon_atlas.py) is used to convert input .csv files and directories of images to stiched icon atlas and .csv files that are placed in the mods folder. It is also able to generate the .swf and config for use with [Inventory Interface Information Injector](https://www.nexusmods.com/skyrimspecialedition/mods/85702) to get the icons inside SkyUI.
