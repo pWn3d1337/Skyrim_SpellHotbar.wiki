@@ -50,3 +50,5 @@ Columns:
 * `FormID_R` - form id of the art object for the right hand without load order index, as HEX number (0x), max 6 digits
 * `Plugin_R` - name of the plugin containing the art object, e.G `SpellHotbar.esp`
 
+The used Nifs for the ArtObjects are copies from vanilla effects with a simple nif change to attach them to the Player's hand
+Attach a `NiStringsExtraData` Node with 1 entry and and set it to `NamedNode&NPC L Hand [LHnd]` or `NamedNode&NPC R Hand [RHnd]`
