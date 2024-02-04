@@ -2,11 +2,11 @@
 [stitch_icon_atlas.py](https://github.com/pWn3d1337/Skyrim_SpellHotbar/blob/master/python_scripts/stitch_icon_atlas.py) is used to convert input .csv files and directories of images to stiched icon atlas and .csv files that are placed in the mods folder. It is also able to generate the .swf and config for use with [Inventory Interface Information Injector](https://www.nexusmods.com/skyrimspecialedition/mods/85702) to get the icons inside SkyUI.
 
 ## Requirements
-Python 3.12 (tested on, maybe works on earlier versions too)
-opencv-python
-pandas
-pil
-java (for creating i4 .swf icons)
+* Python 3.12 (tested on, maybe works on earlier versions too)
+* opencv-python
+* pandas
+* pil
+* java (for creating i4 .swf icons)
 
 ## How to Use
 At the top of the script there are two pathes that must be adapted, first the `mod_root_path` should point to your installed mods `SKSE\Plugins\SpellHotbar` folder, I'm using a MO2 setup.  
