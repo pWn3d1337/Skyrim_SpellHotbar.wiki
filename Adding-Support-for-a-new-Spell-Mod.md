@@ -3,9 +3,10 @@
 
 ## Requirements
 * Python 3.12 (tested on, maybe works on earlier versions too)
-* opencv-python
-* pandas
-* pil
+* python packages: (installable with pip)
+  * opencv-python
+  * pandas
+  * pil
 * java (for creating i4 .swf icons)
 
 ## How to Use
